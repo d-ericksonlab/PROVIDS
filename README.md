@@ -1,6 +1,6 @@
 # LFIA Analyzer Application for Breast Cancer Diagnostic Triplex Assay
 
-This is a simple PySimpleGUI based application for a raspberry pi based lateral flow assay fluoresence imaging system. 
+This is a simple PySimpleGUI based application for a raspberry pi based lateral flow assay imaging system. 
 
 ##Requirements
 
