@@ -1,6 +1,6 @@
-# LFIA Analyzer Application for Duplex EBOV-LASV Colorimetric Diagnostic Assay
+# LFIA Analyzer Application for Triplex LASV-EBOV-MARV Diagnostic Assay
 
-This is a simple PySimpleGUI based application for a raspberry pi based lateral flow assay fluoresence imaging system. 
+This is a simple PySimpleGUI based application for a raspberry pi based lateral flow assay colorimetric imaging system. 
 
 ##Requirements
 
