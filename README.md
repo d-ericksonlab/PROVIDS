@@ -1,4 +1,4 @@
-# LFIA Analyzer Application for Breast Cancer Diagnostic Triplex Assay
+# LFIA Analyzer Application for Duplex EBOV-LASV Colorimetric Diagnostic Assay
 
 This is a simple PySimpleGUI based application for a raspberry pi based lateral flow assay fluoresence imaging system. 
 
